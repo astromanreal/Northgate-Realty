@@ -1,0 +1,6 @@
+{
+  "name": "Northgate Realty",
+  "description": "Minimal multi-page real estate website layout featuring projects, inventory units, about, and contact pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
